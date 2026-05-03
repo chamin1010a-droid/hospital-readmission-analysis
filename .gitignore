@@ -1,0 +1,8 @@
+# Data
+data/
+hospital.db
+
+# Python
+__pycache__/
+*.pyc
+.env
